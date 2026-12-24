@@ -2,6 +2,8 @@
 
 A local AI tutor chatbot built with **FastAPI**, **PyMuPDF**, **NumPy**, and **Ollama** (`llama3.2:3b` + `nomic-embed-text`). You upload a chapter PDF, ask questions in the chat UI, and get grounded answers from the chapter along with at most one matching diagram.
 
+- **Demo Video:** [demo.mp4](demo.mp4) (2-minute walkthrough)
+
 ---
 
 ## 1. Setup and Run Steps
